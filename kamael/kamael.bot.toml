@@ -1,0 +1,15 @@
+[settings]
+loadout_file = "./kam_appearance.toml"
+logo_file = "kam_logo.png"
+name = "Kamael"
+run_command = "C:\\Users\\kyung\\miniconda3\\envs\\rlbots-main\\python.exe ./Kamael.py"
+#run_command = "python ./Kamael.py"
+run_command_linux = "./.venv/bin/python ./Kamael.py"
+agent_id = "impossibum/Kamael"
+
+[details]
+developer = "Impossibum"
+description = "Kamael is a jack of all trades and may choose any number of methods to destroy her enemies."
+fun_fact = "Kamael is actually the next evolution of Diablo."
+language = "python"
+tags = [ "1v1", "teamplay", "heatseeker", "supports-kickoff-only",]

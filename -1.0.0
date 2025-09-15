@@ -1,0 +1,5 @@
+Collecting scipy
+  Downloading scipy-1.16.2-cp312-cp312-win_amd64.whl.metadata (60 kB)
+Requirement already satisfied: numpy<2.6,>=1.25.2 in c:\users\kyung\miniconda3\envs\rlbots-main\lib\site-packages (from scipy) (2.0.2)
+Downloading scipy-1.16.2-cp312-cp312-win_amd64.whl (38.6 MB)
+   ---------------------------------------  38.5/38.6 MB 35.5 MB/s eta 0:00:01
